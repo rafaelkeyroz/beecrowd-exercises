@@ -1,0 +1,6 @@
+codPeca1, numPeca1, valPeca1 = input().split()
+codPeca2, numPeca2, valPeca2 = input().split()
+codPeca1, codPeca2, numPeca1, numPeca2 = int(codPeca1), int(codPeca2), int(numPeca1), int(numPeca2)
+valPeca1, valPeca2 = float(valPeca1), float(valPeca2)
+valorPagar = (valPeca1 * numPeca1) + (valPeca2 * numPeca2)
+print(f"VALOR A PAGAR: R$ {valorPagar:.2f}") 
